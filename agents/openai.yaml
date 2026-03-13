@@ -1,0 +1,4 @@
+interface:
+  display_name: "Perfetto Trace Analyzer"
+  short_description: "Perfetto trace analysis for Android startup and blockers"
+  default_prompt: "Analyze a Perfetto trace to identify Android app startup intervals, main-process stage breakdowns, critical-path blockers, and root-cause reasons for latency or jank."
